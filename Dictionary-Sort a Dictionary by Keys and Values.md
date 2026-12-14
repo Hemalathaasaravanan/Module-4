@@ -1,21 +1,14 @@
 # 🔤 Dictionary-Python Program to Sort a Dictionary by Keys and Values
-
 This Python program demonstrates how to sort a dictionary:
 - Alphabetically by keys
 - Alphabetically by values
 
----
-
 ## 🎯 Aim
-
 To write a Python program that sorts a dictionary's:
 - Keys in alphabetical order
 - Values in alphabetical order
 
----
-
 ## 🧠 Algorithm
-
 1. **Start the program.**
 2. **Define** a dictionary with key-value pairs.
 3. **Sort by Keys**:
@@ -27,12 +20,24 @@ To write a Python program that sorts a dictionary's:
 5. **Display** the original and sorted dictionaries.
 6. **End the program.**
 
----
-
 ## 🧪Program
-Add Code here
+```
+my_dict = {'banana': 3, 'apple': 5, 'cherry': 1}
+
+sorted_by_keys = dict(sorted(my_dict.items()))
+sorted_by_values = dict(sorted(my_dict.items(), key=lambda item: item[1]))
+
+print("Original dictionary:", my_dict)
+print("Sorted by keys:", sorted_by_keys)
+print("Sorted by values:", sorted_by_values)
+```
 
 ## Sample Output
+```
+Original dictionary: {'banana': 3, 'apple': 5, 'cherry': 1}
+Sorted by keys: {'apple': 5, 'banana': 3, 'cherry': 1}
+Sorted by values: {'cherry': 1, 'banana': 3, 'apple': 5}
+```
 
 ## Result
-
+Thus, the Python program to sort a dictionary by keys and by values using the sorted() function was successfully executed, and the output was verified.
